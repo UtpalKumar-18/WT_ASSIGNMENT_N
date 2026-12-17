@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Application Portal – UI Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="preview.html"><span class="brand-mark">S</span><span>STUDENT<span class="brand-light">PORTAL</span></span></a>
+  <span class="topbar-note">ONLINE APPLICATION</span>
+</header>
+<main class="page-wrap">
+  <section class="intro">
+    <div class="eyebrow"><span></span> APPLICATION 2026–27</div>
+    <h1>Student Application <span>Form</span></h1>
+    <p>Complete the form below with accurate information. Fields marked with <b>*</b> are mandatory.</p>
+    <div class="steps" aria-label="Application sections">
+      <span class="step active"><i>01</i> Personal</span>
+      <span class="step"><i>02</i> Academics</span>
+      <span class="step"><i>03</i> Application</span>
+      <span class="step"><i>04</i> Declaration</span>
+    </div>
+  </section>
+  <form id="applicationForm" action="#" method="get">
+    <section class="form-card">
+      <div class="section-heading"><span class="section-icon">01</span><div><h2>Personal Information</h2><p>Tell us a little about yourself.</p></div></div>
+      <div class="form-grid">
+        <div class="field"><label for="full_name">Full Name <b>*</b></label><input id="full_name" name="full_name" type="text" placeholder="Enter your full name" minlength="3" maxlength="50" required><small class="hint">Letters and spaces only.</small><small class="error"></small></div>
+        <div class="field"><label for="usn">USN / Student ID <b>*</b></label><input id="usn" name="usn" type="text" placeholder="IBI24CS134" maxlength="10" required><small class="hint">Example format: 1BI24CS233.</small><small class="error"></small></div>
+        <div class="field"><label for="dob">Date of Birth <b>*</b></label><input id="dob" name="dob" type="date" required><small class="error"></small></div>
+        <div class="field"><label>Gender <b>*</b></label><div class="radio-row"><label class="choice"><input type="radio" name="gender" value="Male"><span>Male</span></label><label class="choice"><input type="radio" name="gender" value="Female"><span>Female</span></label><label class="choice"><input type="radio" name="gender" value="Other"><span>Other</span></label></div><small class="error"></small></div>
+        <div class="field"><label for="email">Email Address <b>*</b></label><input id="email" name="email" type="email" placeholder="you@example.com" maxlength="254" required><small class="error"></small></div>
+        <div class="field"><label for="mobile">Mobile Number <b>*</b></label><input id="mobile" name="mobile" type="tel" inputmode="numeric" placeholder="10-digit mobile number" maxlength="10" required><small class="hint">Enter a 10-digit Indian mobile number.</small><small class="error"></small></div>
+        <div class="field full"><label for="address">Address <b>*</b></label><textarea id="address" name="address" rows="3" minlength="10" maxlength="200" placeholder="House number, street, city, state..." required></textarea><small class="hint">10–200 characters.</small><small class="error"></small></div>
+      </div>
+    </section>
+    <section class="form-card">
+      <div class="section-heading"><span class="section-icon">02</span><div><h2>Academic Information</h2><p>Share your current educational details.</p></div></div>
+      <div class="form-grid">
+        <div class="field"><label for="college">College Name <b>*</b></label><input id="college" name="college" type="text" minlength="3" maxlength="100" placeholder="Enter your college name" required><small class="error"></small></div>
+        <div class="field"><label for="branch">Branch / Department <b>*</b></label><select id="branch" name="branch" required><option value="">Select your department</option><option>Computer Science and Engineering</option><option>Information Science and Engineering</option><option>Electronics and Communication Engineering</option><option>Electrical and Electronics Engineering</option><option>Mechanical Engineering</option><option>Civil Engineering</option><option>Other</option></select><small class="error"></small></div>
+        <div class="field"><label for="semester">Current Semester <b>*</b></label><select id="semester" name="semester" required><option value="">Select semester</option><option>1st Semester</option><option>2nd Semester</option><option>3rd Semester</option><option>4th Semester</option><option>5th Semester</option><option>6th Semester</option><option>7th Semester</option><option>8th Semester</option></select><small class="error"></small></div>
+        <div class="field"><label for="tenth">10th Percentage <b>*</b></label><input id="tenth" name="tenth" type="number" min="0" max="100" step="0.01" placeholder="99%" required><small class="error"></small></div>
+        <div class="field"><label for="puc">12th / PUC Percentage <b>*</b></label><input id="puc" name="puc" type="number" min="0" max="100" step="0.01" placeholder="87%" required><small class="error"></small></div>
+        <div class="field"><label for="cgpa">Current CGPA <b>*</b></label><input id="cgpa" name="cgpa" type="number" min="0" max="10" step="0.01" placeholder="9.31" required><small class="error"></small></div>
+      </div>
+    </section>
+    <section class="form-card">
+      <div class="section-heading"><span class="section-icon">03</span><div><h2>Application Details</h2><p>Choose the opportunity that interests you.</p></div></div>
+      <div class="form-grid">
+        <div class="field"><label for="application_type">Application Type <b>*</b></label><select id="application_type" name="application_type" required><option value="">Select application type</option><option>Internship</option><option>Workshop</option><option>Training Programme</option><option>Other</option></select><small class="error"></small></div>
+        <div class="field"><label for="domain">Preferred Domain <b>*</b></label><select id="domain" name="domain" required><option value="">Select preferred domain</option><option>Web Development</option><option>Artificial Intelligence and Machine Learning</option><option>Data Science</option><option>Cybersecurity</option><option>Cloud Computing</option><option>App Development</option></select><small class="error"></small></div>
+        <div class="field full"><label>Technical Skills <b>*</b></label><div class="skills-grid"><label class="skill-choice"><input type="checkbox" name="skills[]" value="C"><span>C</span></label><label class="skill-choice"><input type="checkbox" name="skills[]" value="C++"><span>C++</span></label><label class="skill-choice"><input type="checkbox" name="skills[]" value="Java"><span>Java</span></label><label class="skill-choice"><input type="checkbox" name="skills[]" value="Python"><span>Python</span></label><label class="skill-choice"><input type="checkbox" name="skills[]" value="HTML"><span>HTML</span></label><label class="skill-choice"><input type="checkbox" name="skills[]" value="CSS"><span>CSS</span></label><label class="skill-choice"><input type="checkbox" name="skills[]" value="JavaScript"><span>JavaScript</span></label><label class="skill-choice"><input type="checkbox" name="skills[]" value="SQL"><span>SQL</span></label><label class="skill-choice"><input type="checkbox" name="skills[]" value="Other"><span>Other</span></label></div><small class="hint">Select at least one skill.</small><small class="error"></small></div>
+        <div class="field full"><label for="reason">Why are you applying? <b>*</b></label><textarea id="reason" name="reason" rows="4" minlength="20" maxlength="500" placeholder="Briefly explain your interest and what you hope to learn..." required></textarea><div class="textarea-meta"><small class="hint">Write between 20 and 500 characters.</small><small id="reasonCount">0 / 500</small></div><small class="error"></small></div>
+      </div>
+    </section>
+    <section class="form-card declaration-card">
+      <div class="section-heading"><span class="section-icon">04</span><div><h2>Declaration</h2><p>Please confirm your information before submitting.</p></div></div>
+      <label class="declaration-choice"><input type="checkbox" id="declaration" name="declaration" value="yes"><span>I hereby declare that all the information provided above is true and correct to the best of my knowledge. <b>*</b></span></label>
+      <small class="error"></small>
+    </section>
+    <div class="submit-area"><p>This is a UI preview. Form submissions are disabled in this preview.</p><button class="submit-btn" type="button" onclick="alert('This is only a UI preview. Run index.php through PHP to test form submission.')">Preview Submit <span aria-hidden="true">→</span></button></div>
+  </form>
+</main>
+<footer class="footer"><span>© 2026 Student Application Portal</span><span>Designed for academic application purposes</span></footer>
+</body>
+</html>
